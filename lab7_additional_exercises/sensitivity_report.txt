@@ -1,0 +1,46 @@
+SENSITIVITY ANALYSIS REPORT
+===========================
+
+Student: MADRONA
+Student ID: TUPM-26-1133
+Random Seed: 261133
+
+ANALYSIS CONFIGURATION
+----------------------
+Selected Features: 5
+Bootstrap Repetitions: 230
+Confidence Level: 95%
+Difference Calculation: Fail Mean - Pass Mean
+
+SELECTED FEATURES
+-----------------
+[3, 159, 300, 434, 553]
+
+SENSITIVITY SUMMARY
+-------------------
+Largest Change in Mean Difference: 5.118282
+Features with Changed Difference Sign: 0
+Features with Changed Ranking: 0
+Available-Case CIs Including Zero: 2
+Imputed CIs Including Zero: 3
+Bootstrap Reproducibility Verified: True
+
+FEATURE COMPARISON
+------------------
+Feature 3: Available-case difference = -43.508857, Imputed difference = -42.417222, Available-case CI = [-110.118990, 22.961402], Imputed CI = [-97.873077, 18.606199]
+Feature 159: Available-case difference = 310.035030, Imputed difference = 304.916748, Available-case CI = [82.236251, 560.097304], Imputed CI = [44.243795, 579.064756]
+Feature 300: Available-case difference = 0.074942, Imputed difference = 0.073948, Available-case CI = [0.009725, 0.151043], Imputed CI = [-0.003895, 0.137195]
+Feature 434: Available-case difference = 15.417653, Imputed difference = 15.237952, Available-case CI = [2.953326, 33.272953], Imputed CI = [4.156578, 29.195578]
+Feature 553: Available-case difference = 0.471385, Imputed difference = 0.387922, Available-case CI = [-0.181813, 1.420256], Imputed CI = [-0.166954, 1.082367]
+
+INTERPRETATION
+--------------
+The two data preparation strategies were compared using
+observed Fail-minus-Pass mean differences and stratified
+bootstrap confidence intervals.
+
+Confidence intervals containing zero do not provide clear
+evidence of a nonzero mean difference at the 95% level.
+
+Bootstrap reproducibility was checked by repeating the
+analysis with identical random seeds.
